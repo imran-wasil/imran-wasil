@@ -11,6 +11,7 @@ Fourth-year **Mechanical Engineering** student at Toronto Metropolitan Universit
 
 | Project | What it does | Tools |
 |---|---|---|
+| [Pan-Tilt Phone Stand](https://github.com/imran-wasil/pan-tilt-phone-stand) 🚧 | Joystick-steered stand that turns a phone left-right and up-down (in progress) | SolidWorks, 3D printing, Arduino |
 | [Joystick-Controlled Arduino Car](https://github.com/imran-wasil/joystick-controlled-car) | Drives by joystick and brakes by itself when a sensor sees an obstacle | Arduino, C/C++, ultrasonic sensor |
 | [Instrumented DC Motor Test Setup](https://github.com/imran-wasil/dc-motor-test-setup) | Logs a motor's vibration and temperature at different voltages | Arduino, ADXL345, thermistor |
 

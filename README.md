@@ -3,7 +3,7 @@
 Fourth-year **Mechanical Engineering** student at Toronto Metropolitan University. I like hands-on problem solving: designing parts, wiring circuits and finding out why something isn't working.
 
 - 🔧 Interested in mechanical design, manufacturing, energy, and gas and HVAC systems
-- 📜 TSSA G3 Gas Technician license (George Brown College) and CSWA certified in SolidWorks
+- 📜 TSSA G3 Gas Technician license (George Brown College) and proficient in SolidWorks
 - 🚇 Summer 2026: Maintenance Operations Student at the TTC
 - 🎯 Looking for a summer 2027 internship in mechanical systems, gas and HVAC, energy or manufacturing
 
